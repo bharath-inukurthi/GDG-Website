@@ -12,8 +12,9 @@ import EventRegistration from "../components/events/solution-challenge-workshop/
 import SolWorkshopDesc from "../components/events/solution-challenge-workshop/SolWorkshopDesc";
 import GitWorkshopDesc from "../components/events/git-workshop/GitWorkshopDesc";
 import GitWorkshopRegistration from "../components/events/git-workshop/GitWorkshopRegistration";
-import NlpWorkshopDesc from "../components/events/nlp-workshop/NlpWorkshopDesc";
+import MlCompetitionDesc from "../components/events/ML-event/ML-eventDesc";
 import LinuxWorkshopDesc from "../components/events/linux-workshop/LinuxWorkshopDesc";
+import MlCompetitionRegistration from "../components/events/ML-event/ML-eventRegistration";
 import LinuxWorkshopRegistration from "../components/events/linux-workshop/LinuxWorkshopRegistration";
 
 export const router = createBrowserRouter([
@@ -66,8 +67,12 @@ export const router = createBrowserRouter([
         element: <GitWorkshopRegistration />,
       },
       {
-        path: "nlp-workshop",
-        element: <NlpWorkshopDesc />,
+        path: "ml-competition",
+        element: <MlCompetitionDesc />,
+      },
+      {
+        path: "ml-competition/register",
+        element: <MlCompetitionRegistration />,
       },
       {
         path: "linux-workshop",
